@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/report/:id",
+      "destination": "/api/report-meta?id=:id"
+    },
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
